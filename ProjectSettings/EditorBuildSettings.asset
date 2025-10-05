@@ -8,3 +8,8 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Main.unity
     guid: f365f0b6fef2eda438cb729e6a9020e7
+  - enabled: 1
+    path: Assets/GameOver.unity
+    guid: 54e87d5dcef55aa4eb5c7f7dfdcbb8ed
+  m_configObjects: {}
+  m_UseUCBPForAssetBundles: 0

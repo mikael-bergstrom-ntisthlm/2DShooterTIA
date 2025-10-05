@@ -33,4 +33,9 @@ public class EnemyController : MonoBehaviour
     Instantiate(boomPrefab, transform.position, Quaternion.identity);
     Destroy(this.gameObject);
   }
+
+  public void SayOuch()
+  {
+    print("Ouch!");
+  }
 }

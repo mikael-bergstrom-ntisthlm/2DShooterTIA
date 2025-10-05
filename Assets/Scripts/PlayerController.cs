@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.UI;
+using UnityEngine.SceneManagement;
 
 public class PlayerController : MonoBehaviour
 {
@@ -58,11 +59,18 @@ public class PlayerController : MonoBehaviour
 
   void OnTriggerEnter2D(Collider2D collision)
   {
+
     if (collision.gameObject.tag == "enemy")
     {
+      collision.gameObject.GetComponent<EnemyController>().SayOuch();
       currentHP--;
-      print("ouch " + currentHP);
       hpSlider.value = currentHP;
+
+      if (currentHP <= 0)
+      {
+        print("GAME OVER");
+        SceneManager.LoadScene("GameOver");
+      }
     }
   }
 }
